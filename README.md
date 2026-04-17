@@ -21,13 +21,8 @@ Takes digitized survival curves from a published trial plus the number-at-risk t
 ```
 .
 ├── reconstruct_km_ipd.R   # main script
-├── data/
-│   ├── BVS.csv            # digitized curve, arm 1
-│   └── DES.csv            # digitized curve, arm 2
-├── output/                # reconstructed IPD + figures (git-ignored)
 ├── README.md
-├── LICENSE
-└── .gitignore
+└── LICENSE
 ```
 
 ## Input format
